@@ -1,0 +1,5 @@
+Synthetic social network data
+No of nodes = 201
+No of edges = 419
+Types of nodes = User, Post, group
+Types of edges = User-friend_of-User, User-member_of-Group, User-wrote-Post, Post-belongs_to-Group, User-liked-Post, Post-tagged_in-User
